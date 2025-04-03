@@ -22,15 +22,19 @@
 
 # **Meeting Notes**
 
-Client Meetings
+## **Client Meetings**
 
-Initial Meeting
-Second Meeting
+* Initial Meeting
+* Second Meeting
 
-Team Meetings
-Initial Meeting
-Second Meeting
-Third Meeting
+## **Team Meetings**
+
+* Initial Meeting
+
+* Second Meeting
+
+* Third Meeting
+
 
 
 
