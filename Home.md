@@ -24,16 +24,14 @@
 
 ## **Client Meetings**
 
-* Initial Meeting
-* Second Meeting
+[Initial Meeting](https://github.com/Aryan13-star/Advanced-Website-Traffic-Exchange-Network.wiki.git)
+[Second Meeting](https://github.com/Aryan13-star/Advanced-Website-Traffic-Exchange-Network.wiki.git)
 
 ## **Team Meetings**
 
-* Initial Meeting
+[Initial Meeting](https://github.com/Aryan13-star/Advanced-Website-Traffic-Exchange-Network.wiki.git)
 
-* Second Meeting
-
-* Third Meeting
+[Second Meeting](https://github.com/Aryan13-star/Advanced-Website-Traffic-Exchange-Network.wiki.git)
 
 
 
