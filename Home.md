@@ -15,9 +15,9 @@
 
 # **Task & User Management**
 
-Task Board
+[Task Board](https://github.com/Aryan13-star/Advanced-Website-Traffic-Exchange-Network.wiki.git)
 
-User Story Board
+[User Story Board](https://github.com/Aryan13-star/Advanced-Website-Traffic-Exchange-Network.wiki.git)
 
 
 # **Meeting Notes**
