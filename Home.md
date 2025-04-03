@@ -15,16 +15,16 @@
 
 # **Task & User Management**
 
-[Task Board](https://github.com/Aryan13-star/Advanced-Website-Traffic-Exchange-Network.wiki.git)
+[Task Board](https://github.com/Aryan13-star/Advanced-Website-Traffic-Exchange-Network/wiki/Task-&-User-Management)
 
-[User Story Board](https://github.com/Aryan13-star/Advanced-Website-Traffic-Exchange-Network.wiki.git)
+[User Story Board](https://github.com/Aryan13-star/Advanced-Website-Traffic-Exchange-Network/wiki/Task-&-User-Management)
 
 
 # **Meeting Notes**
 
 ## **Client Meetings**
 
-[Initial Meeting](https://github.com/Aryan13-star/Advanced-Website-Traffic-Exchange-Network.wiki.git)
+[Initial Meeting](https://github.com/Aryan13-star/Advanced-Website-T
 [Second Meeting](https://github.com/Aryan13-star/Advanced-Website-Traffic-Exchange-Network.wiki.git)
 
 ## **Team Meetings**
