@@ -11,11 +11,14 @@
 
 # **Roles & Responsibilities**
 
-Team Roles
+[Team Roles](https://github.com/Aryan13-star/Advanced-Website-Traffic-Exchange-Network.wiki.git)
 
 # **Task & User Management**
+
 Task Board
+
 User Story Board
+
 
 # **Meeting Notes**
 
