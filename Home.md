@@ -11,7 +11,7 @@
 
 # **Roles & Responsibilities**
 
-[Team Roles](https://github.com/Aryan13-star/Advanced-Website-Traffic-Exchange-Network.wiki.git)
+[Team Roles](https://github.com/Aryan13-star/Advanced-Website-Traffic-Exchange-Network/wiki/Roles-&-Responsibilities)
 
 # **Task & User Management**
 
