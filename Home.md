@@ -24,18 +24,13 @@
 
 ## **Client Meetings**
 
-[Initial Meeting](https://github.com/Aryan13-star/Advanced-Website-T
-[Second Meeting](https://github.com/Aryan13-star/Advanced-Website-Traffic-Exchange-Network.wiki.git)
+[Initial Meeting](https://github.com/Aryan13-star/Advanced-Website-Traffic-Exchange-Network/wiki/Meeting-Notes)
+
+[Second Meeting](https://github.com/Aryan13-star/Advanced-Website-Traffic-Exchange-Network/wiki/Meeting-Notes)
+
 
 ## **Team Meetings**
 
-[Initial Meeting](https://github.com/Aryan13-star/Advanced-Website-Traffic-Exchange-Network.wiki.git)
+[Initial Meeting](https://github.com/Aryan13-star/Advanced-Website-Traffic-Exchange-Network/wiki/Meeting-Notes)
 
-[Second Meeting](https://github.com/Aryan13-star/Advanced-Website-Traffic-Exchange-Network.wiki.git)
-
-
-
-
-
-
-
+[Second Meeting](https://github.com/Aryan13-star/Advanced-Website-Traffic-Exchange-Network/wiki/Meeting-Notes)
