@@ -34,5 +34,7 @@ This SEO Based platform will boost website. Free version will provide option to 
 
 ## References
 [1] M. Javed, C. Herley, M. Peinado, and V. Paxson, “Measurement and Analysis of Traffic Exchange Services,” Internet Measurement Conference, Oct. 2015, doi: https://doi.org/10.1145/2815675.2815708.
+
 [2] O. McDermott, Julien Swana Tansha, A. Trubetskaya, A. Rosa, and R. Moran, “Digital marketing process enhancement in an online store utilising a combination of design of experiments and lean six sigma,” International Journal of Lean Six Sigma, Feb. 2025, doi: https://doi.org/10.1108/ijlss-03-2024-0065.
+
 [3] Gennady Chechin and V. Kolesnichenko, “Comparative Analysis of Options for Organizing Internet Traffic Exchange in Territorially Distributed Communication Networks,” Journal of Aerospace Technology and Management, vol. 16, no. 6, Sep. 2024, doi: https://doi.org/10.1590/jatm.v16.1341.
